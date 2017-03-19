@@ -1,9 +1,16 @@
 # PD3 Platform Backlog
 
-| TODO  | IN PROGRESS  | REVIEW  | DONE  |
-|---|---|---|---|---|
-| Bla foo  |   |   |   |   |
+## Offen
+* Formular / Wizard zur Eingabe von Abstimmungen
+* Filterbare Abstimmungsübersicht
+* Menu und Hauptseite
 
-| Bla foo 2  |   |   |   |   |
 
-| Bla foo 3  |   |   |   |   |
+## In Bearbeitung
+
+
+
+## Wartet auf Review
+
+
+## Fertig

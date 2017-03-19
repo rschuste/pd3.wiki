@@ -1,7 +1,4 @@
-Welcome to the pd3 wiki!
-
-
-
+# PD3 Wiki
 
 
 **[Backlog](Backlog)**
